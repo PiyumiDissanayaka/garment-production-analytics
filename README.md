@@ -121,9 +121,7 @@ It highlights how data analytics tools can support production monitoring, operat
 
 ## Author
 
-**Piyumi Dissanayaka**
+Piyumi Dissanayaka
 
-GitHub: [Add your GitHub profile link]
-
-LinkedIn: [Add your LinkedIn profile link]
+LinkedIn:www.linkedin.com/in/piyumidissanayaka
 
